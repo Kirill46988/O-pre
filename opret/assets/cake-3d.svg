@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 55 500 485" fill="none">
+  <defs>
+    <linearGradient id="plate" x1="103" y1="421" x2="486" y2="478" gradientUnits="userSpaceOnUse"><stop stop-color="#d8c9b1"/><stop offset=".24" stop-color="#fffaf0"/><stop offset=".57" stop-color="#eee2ce"/><stop offset=".82" stop-color="#fffdf8"/><stop offset="1" stop-color="#c6b496"/></linearGradient>
+    <linearGradient id="cakeTop" x1="155" y1="157" x2="447" y2="252" gradientUnits="userSpaceOnUse"><stop stop-color="#6a3828"/><stop offset=".42" stop-color="#9a5b3d"/><stop offset=".76" stop-color="#75412f"/><stop offset="1" stop-color="#4d2b22"/></linearGradient>
+    <linearGradient id="creamFace" x1="151" y1="234" x2="300" y2="413" gradientUnits="userSpaceOnUse"><stop stop-color="#fff1d0"/><stop offset=".3" stop-color="#d8bd94"/><stop offset=".48" stop-color="#f8e5bf"/><stop offset=".7" stop-color="#a86e4b"/><stop offset=".77" stop-color="#f1d7aa"/><stop offset="1" stop-color="#d0a875"/></linearGradient>
+    <linearGradient id="sideFace" x1="297" y1="226" x2="483" y2="365" gradientUnits="userSpaceOnUse"><stop stop-color="#e8c99b"/><stop offset=".24" stop-color="#9a5d3c"/><stop offset=".38" stop-color="#f6dfb5"/><stop offset=".62" stop-color="#d8b68a"/><stop offset=".72" stop-color="#75452f"/><stop offset=".8" stop-color="#f1d6aa"/><stop offset="1" stop-color="#ba855c"/></linearGradient>
+    <linearGradient id="topShine" x1="174" y1="173" x2="313" y2="216" gradientUnits="userSpaceOnUse"><stop stop-color="#c58c64" stop-opacity=".55"/><stop offset="1" stop-color="#c58c64" stop-opacity="0"/></linearGradient>
+    <filter id="softShadow" x="46" y="386" width="508" height="150" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="cakeShadow" x="92" y="85" width="425" height="400" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="topClip"><path d="M135 203 401 111c24-8 47-1 65 15l33 29-232 126-132-78Z"/></clipPath>
+  </defs>
+  <ellipse cx="311" cy="461" rx="192" ry="31" fill="#17100c" opacity=".28" filter="url(#softShadow)"/>
+  <ellipse cx="306" cy="446" rx="207" ry="53" fill="url(#plate)" stroke="#bba989" stroke-width="5"/>
+  <ellipse cx="306" cy="440" rx="166" ry="34" fill="#f7eddd" stroke="#d4c4a8" stroke-width="3"/>
+  <path d="m135 203 132 78v147l-132-73V203Z" fill="url(#creamFace)" stroke="#84553b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m267 281 232-126v145L267 428V281Z" fill="url(#sideFace)" stroke="#75462f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m135 203 266-92c24-8 47-1 65 15l33 29-232 126-132-78Z" fill="url(#cakeTop)" stroke="#593326" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m153 202 246-83c20-7 35-4 49 7l-229 117-87-41Z" fill="url(#topShine)"/>
+  <g clip-path="url(#topClip)" fill="#d4a67d" opacity=".67">
+    <circle cx="186" cy="189" r="3"/><circle cx="217" cy="211" r="2.4"/><circle cx="250" cy="181" r="2.8"/><circle cx="273" cy="226" r="2.2"/>
+    <circle cx="301" cy="194" r="3.2"/><circle cx="333" cy="169" r="2.1"/><circle cx="356" cy="207" r="2.8"/><circle cx="387" cy="181" r="2.2"/>
+    <circle cx="414" cy="148" r="2.6"/><circle cx="445" cy="173" r="2.3"/><circle cx="464" cy="148" r="2.8"/><circle cx="232" cy="241" r="1.9"/>
+  </g>
+  <path d="M145 351 267 418l220-121" stroke="#fff0ce" stroke-opacity=".62" stroke-width="5" stroke-linecap="round"/>
+  <path d="M147 338 267 405l225-121" stroke="#633b2a" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/>
+  <path d="M165 221c38 18 67 34 96 53" stroke="#fff2d6" stroke-opacity=".48" stroke-width="8" stroke-linecap="round"/>
+  <path d="M145 208 264 279" stroke="#fff8e8" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+</svg>

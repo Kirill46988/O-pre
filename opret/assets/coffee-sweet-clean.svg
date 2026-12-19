@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 440" fill="none">
+  <defs>
+    <linearGradient id="mug" x1="105" y1="187" x2="300" y2="328" gradientUnits="userSpaceOnUse"><stop stop-color="#fffdf6"/><stop offset=".48" stop-color="#e7dcc9"/><stop offset=".72" stop-color="#fffdf8"/><stop offset="1" stop-color="#c9baa5"/></linearGradient>
+    <linearGradient id="latte" x1="139" y1="157" x2="283" y2="204" gradientUnits="userSpaceOnUse"><stop stop-color="#74452d"/><stop offset=".5" stop-color="#bd8050"/><stop offset="1" stop-color="#593221"/></linearGradient>
+    <linearGradient id="pastry" x1="294" y1="213" x2="432" y2="333" gradientUnits="userSpaceOnUse"><stop stop-color="#f6cc83"/><stop offset=".52" stop-color="#d58b3d"/><stop offset="1" stop-color="#9d542b"/></linearGradient>
+    <linearGradient id="plate" x1="84" y1="323" x2="430" y2="377" gradientUnits="userSpaceOnUse"><stop stop-color="#ddd0bc"/><stop offset=".5" stop-color="#fffdf7"/><stop offset="1" stop-color="#c4b49f"/></linearGradient>
+    <filter id="shadow" x="24" y="39" width="454" height="377" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <ellipse cx="252" cy="365" rx="178" ry="24" fill="#000" opacity=".28" filter="url(#shadow)"/>
+  <ellipse cx="252" cy="340" rx="164" ry="30" fill="url(#plate)" stroke="#c9baa5" stroke-width="5"/>
+  <ellipse cx="252" cy="336" rx="116" ry="15" fill="#d5c6b0" opacity=".7"/>
+  <path d="M112 184h184l-17 111c-5 31-30 49-75 49s-70-18-75-49l-17-111Z" fill="url(#mug)" stroke="#c9baa5" stroke-width="5"/>
+  <path d="M295 207h28c34 0 38 64 0 70l-44 7" stroke="#eee5d6" stroke-width="17"/>
+  <path d="M294 213h23c19 0 22 46 0 52l-38 6" stroke="#b9aa95" stroke-width="5"/>
+  <ellipse cx="204" cy="187" rx="94" ry="28" fill="#b9aa95"/>
+  <ellipse cx="204" cy="181" rx="88" ry="23" fill="url(#latte)"/>
+  <ellipse cx="204" cy="177" rx="76" ry="16" fill="#e9c99c"/>
+  <path d="M204 194c-8-7-27-18-27-29 0-12 16-14 27-1 11-13 27-11 27 1 0 11-19 22-27 29Z" fill="#fff4df"/>
+  <path d="M204 189v-23m0 7c-6-6-12-9-18-10m18 10c6-6 12-9 18-10" stroke="#d9b585" stroke-width="3" stroke-linecap="round"/>
+  <path d="M325 242c18-26 54-32 77-13 27 22 18 69-15 88-30 17-68 6-76-19-6-18 1-39 14-56Z" fill="url(#pastry)" stroke="#9d542b" stroke-width="4"/>
+  <path d="M333 244c11 16 13 38 1 59m14-66c13 17 15 40 3 68m16-67c13 19 13 39 2 59" stroke="#ffd995" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M122 236c8 48 18 68 39 81" stroke="#fff" stroke-opacity=".65" stroke-width="8" stroke-linecap="round"/>
+</svg>
