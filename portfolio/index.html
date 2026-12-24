@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#08090d">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' data:; frame-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Дизайнер — портфоліо</title>
 <style>
@@ -35,6 +35,15 @@
 
 .cafe-full-preview{min-height:240px}.cafe-full-nav{padding:12px}.cafe-full-nav b{font-size:10px}.cafe-full-nav>span{font-size:6px}.cafe-full-copy{top:62px;left:5%}.cafe-full-copy>span{font-size:7px}.cafe-full-copy h3{font-size:clamp(23px,3.7vw,44px);margin:10px 0}.cafe-full-copy p{font-size:8px}.cafe-full-art{top:80px;right:4%;width:34%;height:125px}.cafe-full-art .coffee-cup{width:65px;height:43px;border-width:2px}.cafe-full-art .coffee-cup:before{top:7px;right:-18px;width:17px;height:20px;border-width:3px}.cafe-full-art .coffee-cup:after{top:3px;left:4px;width:54px;height:5px}
 @media(max-width:700px){.panel-grid{grid-template-columns:1fr}.field{bottom:-130px;height:calc(70% + 130px)}.cafe-full-copy h3{font-size:32px}.navlinks{gap:10px}}
+
+/* М’який перехід поля та підсвічування біля вказівника */
+.field{opacity:var(--scroll-opacity,1);mask-image:linear-gradient(to bottom,transparent 0%,#000 10%,#000 36%,#000c 53%,#0006 70%,#0002 84%,transparent 100%);transition:opacity .12s linear;pointer-events:none}
+.field:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle 155px at var(--pointer-x,-999px) var(--pointer-y,-999px),#d8eaff24 0%,#c1dcff12 38%,transparent 75%);mix-blend-mode:screen;opacity:var(--spot-opacity,0);transition:opacity .25s}
+.flower{scale:1;transition:scale .22s ease-out,filter .22s ease-out}
+.flower.is-lit{scale:var(--bloom-scale,1);filter:brightness(calc(1 + var(--bloom-strength,0)*.65)) drop-shadow(0 0 6px #dcecff80)}
+.panel{overscroll-behavior:contain;max-height:90dvh}
+@media(max-width:700px){.field{bottom:-150px;height:calc(70% + 150px)}.navlinks>a{padding-block:10px}.navlinks .pill{padding:8px 11px}.hero-copy{padding-inline:16px}.panel{width:calc(100% - 24px);padding:18px}.porsche-frame{height:210px}.porsche-frame iframe{height:510px}}
+@media(prefers-reduced-motion:reduce){.field{opacity:1!important}.field:after{display:none}.flower{scale:1!important;filter:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -59,4 +68,5 @@
 <a class="sample" href="design.html" target="_blank" rel="noopener"><div class="porsche-frame"><iframe src="design.html" title="Попередній перегляд Porsche" tabindex="-1" sandbox=""></iframe></div><div class="caption"><b>DRIVE / Porsche</b><span>Відкрити макет ↗</span></div></a>
 </div></div>
 <div class="panel" id="price-panel" popover aria-labelledby="price-title"><div class="panel-head"><h2 id="price-title">Орієнтовні ціни</h2><button type="button" popovertarget="price-panel" popovertargetaction="hide" aria-label="Закрити">×</button></div><div class="price-row"><span>Макет сторінки</span><b>від 4 000 ₴</b></div><div class="price-row"><span>Лендінг</span><b>від 8 000 ₴</b></div><div class="price-row"><span>Багатосторінковий сайт</span><b>за запитом</b></div><p class="note">Приклад прайсу. Остаточна вартість залежить від задачі.</p></div>
+<script src="effects.js" defer></script>
 </body></html>
